@@ -6,7 +6,7 @@ Bekijk het filmpje...
 
 <img width="797" height="449" alt="image" src="https://github.com/user-attachments/assets/7d9c0708-d254-4d59-8beb-f104e7c62c4f" />
 
-..of lees meer over SnappIt op de website: https://snappthis.com/
+..of lees meer over SnappThis op de website: https://snappthis.com/
 
 Design challenge: ontwerp en ontwikkel de SnappThis web app.
 
