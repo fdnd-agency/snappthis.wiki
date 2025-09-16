@@ -20,7 +20,7 @@ Design challenge: ontwerp en ontwikkel de SnappThis web app.
 
 ### Content
 [Content](...) - work in progress  
-[Content](...) - work in progress  
+[API](...) - work in progress  
 
 ## Studentenwerk
 
