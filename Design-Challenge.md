@@ -11,8 +11,16 @@ Bekijk het filmpje...
 Design challenge: ontwerp en maak de SnappThis web app
 
 ## Resources
-[Design](...)  
-[Content](...)
+### Design
+[SnappThis Colour Palette](https://github.com/fdnd-agency/snappthis/blob/main/design/snappthis-colour-palette.pdf)  
+[SnappThis Typography](https://github.com/fdnd-agency/snappthis/blob/main/design/SnappthisLayoutTypography.pdf)  
+[SnappThis Screens](https://github.com/fdnd-agency/snappthis/blob/main/design/2025SnappthisScreens.pdf)   
+[SnappThis Screens Inivte/Login/Register](https://github.com/fdnd-agency/snappthis/blob/main/design/2025SsnappthisScreensInviteLogInRegister.pdf)  
+
+
+### Content
+[Content](...) - work in progress  
+[Content](...) - work in progress  
 
 ## Studentenwerk
 
