@@ -2,7 +2,7 @@
 
 SnappThis is een innovatieve webapplicatie die gebruikers in staat stelt om snel en eenvoudig screenshots te maken, te bewerken en te delen. De app richt zich op gebruiksvriendelijkheid en efficiëntie, waardoor het een ideaal hulpmiddel is voor zowel professionele als persoonlijke doeleinden.
 
-[Bekijk het filmpje](https://vimeo.com/167648023?fl=pl&fe=vl)...
+[Bekijk het filmpje](https://vimeo.com/167648023?fl=pl&fe=vl)
 
 <img width="797" height="449" alt="image" src="https://github.com/user-attachments/assets/7d9c0708-d254-4d59-8beb-f104e7c62c4f" />
 
