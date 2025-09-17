@@ -1,6 +1,6 @@
 # SnappThis
 
-SnappThis is een applicatie om samen foto mind maps, of wel SnappMaps, te maken. Het is een onderzoeksproject dat wordt ondersteund door de Hogeschool van Amsterdam.
+SnappThis is een innovatieve webapplicatie die gebruikers in staat stelt om snel en eenvoudig screenshots te maken, te bewerken en te delen. De app richt zich op gebruiksvriendelijkheid en efficiëntie, waardoor het een ideaal hulpmiddel is voor zowel professionele als persoonlijke doeleinden.
 
 Bekijk het filmpje...
 
@@ -8,7 +8,7 @@ Bekijk het filmpje...
 
 ..of lees meer over SnappThis op de website: https://snappthis.com/
 
-Design challenge: ontwerp en ontwikkel de SnappThis web app.
+Design challenge: Ontwerp en ontwikkel een webapplicatie voor SnappThis die gebruikers een intuïtieve en naadloze ervaring biedt bij het maken, bewerken en delen van screenshots.
 
 ## Resources
 ### Design
