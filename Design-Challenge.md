@@ -10,6 +10,8 @@ SnappThis is een innovatieve webapplicatie die gebruikers in staat stelt om snel
 
 Design challenge: Ontwerp en ontwikkel een webapplicatie voor SnappThis die gebruikers een intuïtieve en naadloze ervaring biedt bij het maken, bewerken en delen van screenshots.
 
+[Project board](https://github.com/orgs/fdnd-agency/projects/82)
+
 ## Resources
 ### Design
 [SnappThis Colour Palette](https://github.com/fdnd-agency/snappthis/blob/main/design/snappthis-colour-palette.pdf)  
