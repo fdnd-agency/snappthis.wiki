@@ -1,6 +1,6 @@
 # SnappThis
 
-SnappThis is een innovatieve webapplicatie die gebruikers in staat stelt om snel en eenvoudig screenshots te maken, te bewerken en te delen. De app richt zich op gebruiksvriendelijkheid en efficiëntie, waardoor het een ideaal hulpmiddel is voor zowel professionele als persoonlijke doeleinden.
+Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenvoudig 'photo mind maps' (of 'snappmaps') te maken met een groep: een verzameling foto's gemaakt door de groepsleden naar aanleiding van een foto-opdracht (een onderwerp). De app richt zich op een gebruiksvriendelijke en efficiënte manier van groepen maken, onderwerpen uitzetten, foto's maken, delen en bekijken, waardoor het een ideaal hulpmiddel is voor zowel professionele als persoonlijke doeleinden.
 
 [Bekijk het filmpje](https://vimeo.com/167648023?fl=pl&fe=vl)
 
@@ -8,17 +8,16 @@ SnappThis is een innovatieve webapplicatie die gebruikers in staat stelt om snel
 
 ..of lees meer over SnappThis op de website: https://snappthis.com/
 
-Design challenge: Ontwerp en ontwikkel een webapplicatie voor SnappThis die gebruikers een intuïtieve en naadloze ervaring biedt bij het maken, bewerken en delen van screenshots.
+Design Challenge: Ontwerp en ontwikkel een webapplicatie voor Snappthis die gebruikers een intuïtieve en naadloze ervaring biedt bij het maken en delen van foto's en 'photo mind maps' binnen een groep.
 
 [Project board](https://github.com/orgs/fdnd-agency/projects/82)
 
 ## Resources
 ### Design
-[SnappThis Colour Palette](https://github.com/fdnd-agency/snappthis/blob/main/design/snappthis-colour-palette.pdf)  
-[SnappThis Typography](https://github.com/fdnd-agency/snappthis/blob/main/design/SnappthisLayoutTypography.pdf)  
 [SnappThis Screens](https://github.com/fdnd-agency/snappthis/blob/main/design/2025SnappthisScreens.pdf)   
 [SnappThis Screens Inivte/Login/Register](https://github.com/fdnd-agency/snappthis/blob/main/design/2025SsnappthisScreensInviteLogInRegister.pdf)  
-
+[SnappThis Colour Palette](https://github.com/fdnd-agency/snappthis/blob/main/design/snappthis-colour-palette.pdf)  
+[SnappThis Typography](https://github.com/fdnd-agency/snappthis/blob/main/design/SnappthisLayoutTypography.pdf)  
 
 ### Content
 [Content](...) - work in progress  
