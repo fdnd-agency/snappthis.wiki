@@ -31,21 +31,22 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+| Gijs |	[repository](...)  |	[live site](...) |
+| Tjeerd |	[repository](...)  |	[live site](...) |
+| Thomas |	[repository](...)  |	[live site](...) |
+| Julian |	[repository](...)  |	[live site](...) |
+| Heba |	[repository](...)  |	[live site](...) |
+| Ahlam |	[repository](...)  |	[live site](...) |
+
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Anouk
+* Miel
+* Iris
+
+[repository](https://github.com/fdnd-agency/snappthis)  
+[live site](...) 
 
  
 
