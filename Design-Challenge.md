@@ -8,7 +8,7 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 
 ..of lees meer over SnappThis op de website: https://snappthis.com/
 
-Design Challenge: Ontwerp en ontwikkel een webapplicatie voor Snappthis die gebruikers een intuïtieve en naadloze ervaring biedt bij het maken en delen van foto's en 'photo mind maps' binnen een groep.
+**Design Challenge: Ontwerp en ontwikkel een webapplicatie voor Snappthis die gebruikers een intuïtieve en naadloze ervaring biedt bij het maken en delen van foto's en 'photo mind maps' binnen een groep.**
 
 [Project board](https://github.com/orgs/fdnd-agency/projects/82)
 
