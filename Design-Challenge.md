@@ -19,6 +19,8 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 [SnappThis Colour Palette](https://github.com/fdnd-agency/snappthis/blob/main/design/snappthis-colour-palette.pdf)  
 [SnappThis Typography](https://github.com/fdnd-agency/snappthis/blob/main/design/SnappthisLayoutTypography.pdf)  
 
+[Bekijk hier alle SnappThis bestanden](https://icthva-my.sharepoint.com/:f:/r/personal/m_ten_brink_hva_nl/Documents/SnappthisFDND?csf=1&web=1&e=BFipA4)
+
 ### Content
 [Content](...) - work in progress  
 [API](...) - work in progress  
