@@ -37,6 +37,8 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 | Julian |	[repository](...)  |	[live site](...) |
 | Heba |	[repository](...)  |	[live site](...) |
 | Ahlam |	[repository](...)  |	[live site](...) |
+| Jadon |	[repository](...)  |	[live site](...) |
+
 
 
 **Sprint 14: Lose Your Head**  
