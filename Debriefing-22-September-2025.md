@@ -39,11 +39,17 @@ Wij zullen de pagina live zetten op Netlify of Vercel.
 
 ## Gebruikers van het eindresultaat
 De website is bedoeld voor onder andere docenten (en hun leerlingen), teamleiders en onderzoekers, om een creatief en visueel onderzoek te starten en zo een inzicht te krijgen van verschillende ideeën en interpretaties van groepsleden.
+We gaan hier uit van twee gebruikersprofielen:
+- **De initiator** van een groep en van de foto-opdrachten (vaak een docent, maar kan ook een student zijn…)
+- **De leden van de groep**, die foto's gaan maken en toevoegen (vaak studenten) <br>
+Er zijn verschillen in wat deze twee groepen kunnen/mogen doen in de applicatie.
 
 ## Vragen
 Wij hadden nog twee vragen:
-Is het de bedoeling dat er gecomment kan worden bij een foto?
-Kunnen we toegang krijgen tot de bestanden van de voorbeeldprojecten?
+- **Is het de bedoeling dat er gecomment kan worden bij een foto?**
+"Persoonlijk voel ik niets voor een comment-functie. Te weinig meerwaarde in de context van deze visuele app en eerder een uitnodiging voor 'lame' remarks ('Mooie foto!' 'Zo'n fiets heb ik ook', …) Maar ik sta open voor nieuwe/extra functionaliteiten die het nadenken over en het (gezamelijk) interpreteren van foto's (of hele 'snappmaps') ondersteunt."
+
+- **Kunnen we toegang krijgen tot de bestanden van de voorbeeldprojecten?** Komt eraan.
 
 
 Het was leuk om kennis te maken, wij kijken er naar uit om met het project te beginnen 😊
