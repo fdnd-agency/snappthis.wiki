@@ -1,0 +1,2 @@
+- Design: https://www.figma.com/design/ZpUnjTTKth5AHhfBd7qjcG/SnappThis?node-id=40-3&p=f&t=0e2gMWpdsNP264IX-0
+- Sitemap & user journey: https://www.figma.com/board/aIExdeeMtV8fQrmc3RYlKv/SnappThis?node-id=0-1&t=CUja7IXvnThEbm2p-1
