@@ -13,7 +13,7 @@
 * Make the layout of the list
 
 #### As a tutor or group member, I want to be able to switch what group I am looking at, so that I can see the submitted pictures for different groups.
-#### As a tutor or group member, I want to tap a picture to see its details
+#### As a tutor or group member, I want to tap a picture to see its details, so I can get to know more about it
 #### As a group member, I want to be able to leave feedback at pictures, so that the creator knows how I feel about it.
 #### As a group member, I want to see all the post of a specific location so I can see what is around the area.
 #### As a tutor or group member, receive feedback by like/dislike so that people can judge my post.
