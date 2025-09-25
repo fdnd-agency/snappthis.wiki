@@ -23,6 +23,8 @@
 ### Group Management
 #### As a tutor, I want to be able to create mindmaps with a deadline so that the members of my group can post pictures until a certain time.
 #### As a tutor, I want to be able to invite specific people to participate in a SnappMap.
+#### As a tutor, I want to be able to give certain people in my group permission to start a SnappMap themselves, so that my assistant could start one as well.
+#### As a tutor, I want to be able to toggle whether people can add pictures from their camera roll, so that I can stop my members from using existing photos.
 
 ### Profiles
 #### As a group member, I want to be able to see which groups I am part of.
