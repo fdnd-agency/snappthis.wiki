@@ -4,14 +4,13 @@
 ## Stories
 ### SnappMaps
 
-##### 
 #### As a tutor or group member, I want to be able to view the posted pictures in my mindmap in grids of different sizes or as a list to make it easier to find what I'm looking for.
 
 (Examples of tasks)
 
-##### Make the dropdown menu of the layout grid and list
-##### Make the layout of the grid
-##### Make the layout of the list
+* Make the dropdown menu of the layout grid and list
+* Make the layout of the grid
+* Make the layout of the list
 
 #### As a tutor or group member, I want to be able to switch what group I am looking at, so that I can see the submitted pictures for different groups.
 #### As a group member, I want to be able to leave feedback at pictures, so that the creator knows how I feel about it.
