@@ -6,7 +6,7 @@ config:
 ---
 erDiagram
     SNAPPMAP ||--o{ SNAPP : contains
-    GROUP ||--|{ SNAPPMAP : has
+    GROUP ||--o{ SNAPPMAP : has
     GROUP ||--o{ USER : includes
     USER ||--o{ GROUP : creates
     SNAPP ||--|| USER : belongs_to
