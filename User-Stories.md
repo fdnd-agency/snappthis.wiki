@@ -45,8 +45,8 @@ Because we can't handle all user stories we are going to divide this through all
 ## SnappMap (detail)
 - As a group member, I want to be able to leave feedback at pictures, so that the creator knows how I feel about it.
 - As a group member, I want to see all the post of a specific location so I can see what is around the area.
-- As a tutor or group member, receive feedback by like/dislike so that people can judge my post.
 - As a tutor or group member, I want to know in which subject I am in, so that I know which group I am in.
+- As a tutor or group member, I want to know to see all the pictures of the author so I can see what the author has made.
 
 ## Profile
 - As a group member, I want to be able to see which groups I am part of.
