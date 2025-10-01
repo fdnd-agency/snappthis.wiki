@@ -71,6 +71,7 @@ One group can contain many snappmaps (one to many)
 ### Vragen
 - Hoe query ik hoeveel likes, dislikes en stars een SnappMap in totaal heeft?
 
+### Mermaid (verouderd)
 ```mermaid
 ---
 config:
