@@ -2,3 +2,11 @@ Every Monday, Wednesday and Friday we do a standup where we discuss our progress
 
 ### Wednesday October 1st
 Today we did our first Stand up. The grand obstacle we had is that there is not a lot of dedication in the schedule. To prevent this is to do a Planning Poker to guarantee dividing the tasks within the team.
+
+### Monday October 6th
+**Miel**
+Loopt vast met het fetchen in de server.js bestand wil hier wat tips voor vragen bij de docenten.
+**Anouk**
+Heeft gewerkt aan styling maar loopt vast aan dynamische data verzamelen
+**Iris**
+Heeft gewerkt aan de overzichtspagina en is het overzicht kwijt van het project. Goed om info te verzamelen wat donderdag af te maken.
