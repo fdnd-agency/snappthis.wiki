@@ -33,7 +33,7 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 | :--------------- | :--------------- | :--------------- |
 | Gijs |	[repository](https://github.com/gijscreator/the-client-website)  |	[live site](https://gijscreator.github.io/the-client-website/) |
 | Tjeerd |	[repository](https://github.com/Tjeerd-JW/the-client-website)  |	[live site](https://tjeerd-jw.github.io/the-client-website/) |
-| Thomas |	[repository](...)  |	[live site](...) |
+| Thomas |	[repository](https://github.com/ThomasSeisveld/snappthis)  |	[live site](https://thomasseisveld.github.io/snappthis/) |
 | Julian |	[repository](https://github.com/juliandavelaar/the-client-website)  |	[live site](https://juliandavelaar.github.io/the-client-website/) |
 | Heba |	[repository](https://github.com/handouh1/the-client-website)  |	[live site](https://handouh1.github.io/the-client-website/) |
 | Ahlam |	[repository](https://github.com/addaahva/the-client-website)  |	[live site](https://addaahva.github.io/the-client-website/) |
@@ -48,7 +48,7 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 * Iris
 
 [repository](https://github.com/fdnd-agency/snappthis)  
-[live site](...) 
+[live site](https://preeminent-gumption-453ef1.netlify.app/) 
 
  
 
