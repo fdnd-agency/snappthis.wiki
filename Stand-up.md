@@ -12,3 +12,14 @@ Heeft gewerkt aan styling maar loopt vast aan dynamische data verzamelen
 
 **Iris**
 Heeft gewerkt aan de overzichtspagina en is het overzicht kwijt van het project. Goed om info te verzamelen wat donderdag af te maken.
+
+### Wednesday October 15h
+**Miel**
+Gewerkt aan de header component en aan de overzichtspagina, loopt tegen het layout grid aan.
+
+**Anouk**
+Aan eigen project gewerkt, weet niet waar te beginnen.
+
+**Iris**
+Heeft de navigatie balk gemaakt en groupoverview page en loopt nergens tegen aan.
+
