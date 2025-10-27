@@ -33,3 +33,14 @@ Gewerkt aan de You pagina, liep tegen de database aan en gaat verder met het dat
 
 **Iris**
 Group overview pagina is af, en wat feedback gegeven op Pull request, loopt nergens tegen aan.
+
+
+### Monday October 27th
+**Anouk**
+Niets gedaan sinds de laatste vakantie, you pagina afmaken en zorgen dat de settings af zijn
+
+**Miel**
+Heeft een nieuwe branch gemaakt van de snapmap overview page, dit moet nog gemerged worden, loopt nergens tegen aan.
+
+**Iris**
+Feedback van Justs en Dorien doorgevoerd, rework routing, mening over de routing ontvangen, 
