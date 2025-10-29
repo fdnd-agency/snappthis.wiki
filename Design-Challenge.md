@@ -27,7 +27,7 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 
 ## Studentenwerk
 
-**Sprint 3: All human**  
+**Sprint 2: The Client** 
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
@@ -39,8 +39,8 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 | Ahlam |	[repository](https://github.com/addaahva/the-client-website)  |	[live site](https://addaahva.github.io/the-client-website/) |
 | Jadon |	[repository](https://github.com/Jadonfdnd/the-client-website)  |	 |
 
-
-**Sprint 2: The Client**  
+**Sprint 3: All human** 
+ 
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
