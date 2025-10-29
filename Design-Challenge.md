@@ -27,7 +27,7 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 
 ## Studentenwerk
 
-**Sprint 2: The Client**  
+**Sprint 3: All human**  
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
