@@ -1,67 +1,89 @@
-A lot of students struggled with the fact where the homepage is of the website. But the main purpose for the web application is it to let it work for students. Here are the most important feedback points to work on in Sprint 15.
+## Thursday, October 9 – Sprint Review
 
-Task Management
+A lot of students struggled with knowing where the homepage of the website is. The main purpose of the web application is for it to work **for students**. Here are the most important feedback points to work on in **Sprint 15**.
 
-For the first years students who makes the website individually they will focus on more on a page. So there will be a task management to each 3 students (1 squad) where every student will focus on one page.
+## Task Management
 
-There will also a be gathering where we talk about if the sitemap is accurate.
-What is the start position of the wire flow when opening the app? The client explained 3 situations.
+For first-year students working individually, each student will focus on **one page**.  
+Each squad of **3 students** will have a task management setup so that each student focuses on one page.
 
-Situations
+There will also be a meeting to discuss whether the sitemap is accurate.  
+**Key question:** What is the starting point of the wireflow when opening the app? The client described **three situations**:
 
-Situation 1: New user
-You will start at the landing page. The page where you will sign up for the app.
+### Situations
 
-Situation 2: Logged in but not in groups
-You will start on the all groups page, where you can add
+**1. New user**  
+- Starts at the **landing page**, where you sign up for the app.  
 
-Situation 3: Logged in
+**2. Logged in but not in any groups**  
+- Starts on the **all groups page**, where you can add new groups.  
 
-You will start at the last group you captured a picture on.
+**3. Logged in**  
+- Starts at the **last group you captured a picture on**.  
 
-You also have different roles as user with rights to add/remove users in a group. You have the user general (when you sign up as a student), you also have an administrator who can manage groups to add/remove users.
+You also have different user roles with rights to add/remove users within a group:
 
-Explore
+- **General user**  signed up as a student  
+- **Administrator**  can manage groups, add/remove users  
 
-The explore function is optional and more for the desktop and is an optional task because the client said the focus is more on the basic functionality of the web application. The database is accurate but it have to be proceed well with catching URL.
 
-Design
+## Explore
 
-The design that is made what we receive is the reference where we should hold on to. Taking not too much time to redesign and update the stylesheet to its design [requirements](https://github.com/fdnd-agency/snappthis/blob/main/design/SnappthisLayoutTypography.pdf). There will be an update on the stylesheet.
+The **explore function** is optional, mainly for desktop.  
+The client said the focus should remain on **basic functionality**.  
+The database is accurate but URLs need to be handled carefully.
 
-## Woensdag 29 Oktober
-Op Woensdag 29 Oktober hebben we een sprint review gehad met de Opdrachtgever. Hier is een beschrijving over wat voor Feedback we hebben ontvangen voor de aankomende sprint.
 
-We hebben deze keer meer gewerkt aan componenten zoals de Navigation Bar, Group overview page en You page en aan de SnappMap overview page. Feedback hebben we ontvangen naarmate we onze website lieten zien aan de opdrachtgever. 
+## Design
 
-**Iris - Group Overview Page**
-- Te lange titel wrappen naar een extra regel ipv puntje puntje puntje
-- Icoontjes zijn iets te klein
-- Contrast van de kleine tekst is goedgekeurd
-- Icoontje met plusje zelf toevoegen of opdrachtgever vragen
-- Back button, niet nodig
-- 0.3 letter spacing toevoegen aan “your groups”
-- Active state staat op to do
- 
-**Anouk -  You Page**
-- Streepjes tussen de informatie die wordt gegeven
-- Is other echt nodig als je ook “wil liever niet zeggen” hebt – ja wel – nu is het female, male, pfere not to say, other  (niet verplicht maken)
-- Geboortedatum specificeren naar decades (80s, 90s, 00s)
-- Als de verplichte opties niet zijn opgegeven staat er geen empty state
- 
-**Miel - SnapMap Overview Page**
-- Mobile minimaal twee kolommen laten zien
-- Laptop beginnen van 3/4/5 breed omdat je meer ruimte hebt
-- Kijk nog even goed naar de informatie die in de list staat (op verschillende locaties)
-- Waarom de grid optie anders dan het design?  Nu is het te aanwezig, liever het design aanhouden
-- Ronde hoekjes aan de foto’s, waarom? Ronde hoekjes kan maar dan moeten we hiervoor even een studie voor opzetten. Verschillende versies met border radius en margin.
- 
-**Algemeen**
-Kan je andermans profiel zien? 
-Nee, je kan niet naar een andere profiel gaan. Wel kan je zien wat de gebruiker voor foto's heeft gemaakt.
+The design we received is a reference we should follow.  
+Do not spend too much time redesigning — just **update the stylesheet** to match the [design requirements](https://github.com/fdnd-agency/snappthis/blob/main/design/SnappthisLayoutTypography.pdf).  
+There will be an update to the stylesheet.
 
-Kan een groep meerdere SnappMaps tegelijk open hebben? 
-Ja absoluut. Het zal completer zijn als in de snappmap navigatie ook de groene kleur gebruiker voor actief.
 
-Kan er binnen een groep twee SnappMaps met dezelfde naam?
-Nee (dan moet daar wel een error code voor moeten komen)
+## Wednesday, October 29 – Sprint Review
+
+On Wednesday, October 29, we had a **sprint review** with the client.  
+Here’s a summary of the feedback received for the upcoming sprint.  
+
+This time, we focused more on components like the **Navigation Bar, Group Overview Page, You Page**, and **SnapMap Overview Page**. Feedback was received as we demonstrated the website to the client.
+
+
+### Iris – Group Overview Page
+
+- Titles too long — wrap onto a new line instead of using ellipsis  
+- Icons are a bit too small  
+- Contrast of small text approved  
+- Add plus icon yourself or ask the client  
+- Back button is not needed  
+- Add 0.3 letter spacing to “your groups”  
+- Active state is still “to do”  
+
+
+### Anouk – You Page
+
+- Add dashes between pieces of information  
+- Is “other” really needed if you already have “prefer not to say”? → Yes, keep it (now: female, male, prefer not to say, other)  
+- Birthdate should be displayed as decades (80s, 00s, etc.)  
+- If required options aren’t filled in, an empty state should appear  
+
+
+### Miel – SnapMap Overview Page
+
+- Mobile should display **at least two columns**  
+- Laptop should start with 3/4/5 columns because there’s more space  
+- Review the information shown in the list (it’s in different locations)  
+- Why is the grid option different from the design? Currently it’s too dominant — follow the design  
+- Rounded corners on photos — why? Rounded corners are fine, but we need a study first: test different versions with border-radius and margin  
+
+
+### General
+
+- **Can you see other people’s profiles?**  
+  No, you cannot navigate to another profile. But you **can see the photos they have taken**.  
+
+- **Can a group have multiple SnapMaps open at the same time?**  
+  Yes, absolutely. It would be more complete if the SnapMap navigation also highlights the **active user in green**.  
+
+- **Can two SnapMaps in a group have the same name?**  
+  No — an error code should appear if that happens.  
