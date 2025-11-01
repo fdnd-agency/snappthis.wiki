@@ -1,3 +1,34 @@
+A lot of students struggled with the fact where the homepage is of the website. But the main purpose for the web application is it to let it work for students. Here are the most important feedback points to work on in Sprint 15.
+
+Task Management
+
+For the first years students who makes the website individually they will focus on more on a page. So there will be a task management to each 3 students (1 squad) where every student will focus on one page.
+
+There will also a be gathering where we talk about if the sitemap is accurate.
+What is the start position of the wire flow when opening the app? The client explained 3 situations.
+
+Situations
+
+Situation 1: New user
+You will start at the landing page. The page where you will sign up for the app.
+
+Situation 2: Logged in but not in groups
+You will start on the all groups page, where you can add
+
+Situation 3: Logged in
+
+You will start at the last group you captured a picture on.
+
+You also have different roles as user with rights to add/remove users in a group. You have the user general (when you sign up as a student), you also have an administrator who can manage groups to add/remove users.
+
+Explore
+
+The explore function is optional and more for the desktop and is an optional task because the client said the focus is more on the basic functionality of the web application. The database is accurate but it have to be proceed well with catching URL.
+
+Design
+
+The design that is made what we receive is the reference where we should hold on to. Taking not too much time to redesign and update the stylesheet to its design [requirements](https://github.com/fdnd-agency/snappthis/blob/main/design/SnappthisLayoutTypography.pdf). There will be an update on the stylesheet.
+
 ## Woensdag 29 Oktober
 Op Woensdag 29 Oktober hebben we een sprint review gehad met de Opdrachtgever. Hier is een beschrijving over wat voor Feedback we hebben ontvangen voor de aankomende sprint.
 
