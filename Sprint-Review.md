@@ -86,4 +86,8 @@ This time, we focused more on components like the **Navigation Bar, Group Overvi
   Yes, absolutely. It would be more complete if the SnapMap navigation also highlights the **active user in green**.  
 
 - **Can two SnapMaps in a group have the same name?**  
-  No — an error code should appear if that happens.  
+  No — an error code should appear if that happens.
+
+- Dark mode is currently not a priority.
+- Your profile page only ever displays your own pictures.
+- Don't use a green background for text that is not interactive.
