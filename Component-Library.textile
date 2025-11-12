@@ -1,0 +1,18 @@
+# Components
+
+Header
+├── Layout-navigation
+├── Sort / Starred
+└── Add
+    ├── SnappMap
+    └── Group
+
+Navigation
+
+Gallery
+├── Gridstate
+└── Listview
+
+Capture Snapp
+
+Feedback
