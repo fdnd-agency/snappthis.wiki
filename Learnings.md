@@ -34,3 +34,8 @@
 - Anouk: Kleinere specifiekere issues & user stories. Mijn hoofd heeft nog steeds chaos. Meer overzicht.
 - Iris: Betere communicatie? Betere projectstructuur? Iedereen werkt zelfstandiger? Iedereen toont meer initiatief? We tonen meer initiatief binnen het team. We werken wat zelfstandiger. We hebben duidelijke afspraken zodat we elk aan de slag kunnen. We houden standups. 
 - Miel: Het projectboard is opgeruimd. Meer focussen op de basis. 
+
+
+# 28 November 2025
+
+![IMG_0649](https://github.com/user-attachments/assets/19af85c5-a0e7-4937-830d-f4dcf3000625)
