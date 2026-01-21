@@ -1,4 +1,4 @@
-## Thursday, October 9 – Sprint Review
+# Thursday, October 9 – Sprint Review
 
 A lot of students struggled with knowing where the homepage of the website is. The main purpose of the web application is for it to work **for students**. Here are the most important feedback points to work on in **Sprint 15**.
 
@@ -41,7 +41,7 @@ Do not spend too much time redesigning — just **update the stylesheet** to mat
 There will be an update to the stylesheet.
 
 
-## Wednesday, October 29 – Sprint Review
+# Wednesday, October 29 – Sprint Review
 
 On Wednesday, October 29, we had a **sprint review** with the client.  
 Here’s a summary of the feedback received for the upcoming sprint.  
@@ -91,3 +91,28 @@ This time, we focused more on components like the **Navigation Bar, Group Overvi
 - Dark mode is currently not a priority.
 - Your profile page only ever displays your own pictures.
 - Don't use a green background for text that is not interactive.
+
+# Wednesday, November 26 – Sprint Review
+- Make the list/grid a smaller menu (make it work on mobile).
+- Remove the small grid on mobile? First work it out, then look at it next time.
+- Border radius? The emotional value behind the research is good, but make sure to view it in the context of a specific product. We are dealing with a grid in a layout, scrollable and making maximum use of the available space. You don’t want too much empty space. In the design, the photos are placed directly against the edges without margins; keeping white space creates many more lines. So I would prefer not to do that.
+- All tags and buttons should have the same border radius.
+- Dark mode is a nice idea — if we turn what is light into dark, we’re already a long way there.
+- A skeleton screen can also be used on mobile.
+- On the home page, when you are logged in, you should land on an active snap map.
+- The welcome message is nice, but is it necessary? It’s better to go straight to an active snap map and add the welcome message as a loading state.
+
+# Wednesday, November 26 – Sprint Review
+- Do we really need the labels in the header?
+- Routing has now been updated.
+- The sidebar is fantastic, great that it works responsively.
+- Great that the add button only works on mobile.
+- On the home page there is now an overview of the most recent snap maps — a nice experiment.
+- There could also be an overview showing the most liked or most recent snap maps.
+- We are going to combine everything into one.
+- Identify what the next group will work on for our handover.
+- We asked which parts from the first-year projects they would like to see return, but she didn’t really have an answer.
+- Take another good look at the information structure.
+- Make sure that liking only works on other people’s photos.
+- Go through the MoSCoW method carefully.
+- Next meeting: Friday, January 23, 2026, from 10:00 to 11:00.
