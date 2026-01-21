@@ -102,7 +102,7 @@ This time, we focused more on components like the **Navigation Bar, Group Overvi
 - On the home page, when you are logged in, you should land on an active snap map.
 - The welcome message is nice, but is it necessary? It’s better to go straight to an active snap map and add the welcome message as a loading state.
 
-# Wednesday, November 26 – Sprint Review
+# Wednesday, December 17 – Sprint Review
 - Do we really need the labels in the header?
 - Routing has now been updated.
 - The sidebar is fantastic, great that it works responsively.
