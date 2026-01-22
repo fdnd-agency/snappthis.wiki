@@ -4,7 +4,7 @@ These are all the components which are in the code explained.
 
 ## Header 
 
-<img width="1600" height="544" alt="image" src="https://github.com/user-attachments/assets/19a373ec-769e-492e-82bc-d699382ff2b8" />
+<img width="1600" height="400" alt="image" src="https://github.com/user-attachments/assets/19a373ec-769e-492e-82bc-d699382ff2b8" />
 
 The header component is included in every page, with binding it will show up the appropriate icon which is suiting the page where you are currently in.
 
@@ -14,6 +14,10 @@ In the header there is also the SnappMap dropdown. From here you can navigate to
 
 
 ## NavBar
+
+<img width="990" height="152" alt="image" src="https://github.com/user-attachments/assets/87794cd8-b710-4bcd-a93d-f032b7ae3e77" />
+
+The NavBar is always on the page this component shows on which page you are currently in. The navigation bar includes home, explore, group and you. With the active state (green color) you can see on which page you are in. The navigation bar will replace to the top on the desktop which only will show the icon.
 
 ## Sidebar
 
@@ -31,9 +35,24 @@ The sort function is deleted due lack of time to work on. The sort function is a
 
 ## Card
 
+<img width="732" height="200" alt="image" src="https://github.com/user-attachments/assets/be277b9a-764f-452f-a22c-ad35d127abb7" />
+
+The Card component is block which will include text and an icon this is mostly used to display information of the function of its card. This can be used for buttons aswel.
+
 ## SnappMapPreview
 
+<img width="1984" height="450" alt="image" src="https://github.com/user-attachments/assets/040c1130-4fd7-4ecb-8dc8-91d3ed529973" />
+
+This is a little showcase of a snappmap, this will be shown on the homepage where you can click directly to this snappmap. It is also shown on the You page where you can see the SnappMaps that you are currently in.
 
 ## Snap
 
-## Capture
+<img width="1728" height="250" alt="image" src="https://github.com/user-attachments/assets/dd685ebd-b8d2-43f4-a88f-b551450424cb" />
+
+The Snap component will be displayed on the snappmap overview page. Here you can see the picture which is performance friendly and when the list navigation is on. It also displays the author and the location of its snap.
+
+## Add
+
+<img width="504" height="476" alt="image" src="https://github.com/user-attachments/assets/94623896-02c8-4d39-8b7f-7b8f58c9b2fd" />
+
+The Add component is a component where you add a post on the SnappMap overview page. This button is only available on mobile devices. 
