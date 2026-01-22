@@ -15,10 +15,10 @@ SnappThis is not yet ready to go live. The database in Directus has been set up 
 - Profile page 
 
 ### Pages that are not finished yet:
-- Home (needs different content)
-- Explore (does not exist yet)
-- Snapp detail page (needs styling)
-- Profile page (needs styling)
+- Home _(needs different content)_
+- Explore _(does not exist yet)_
+- Snapp detail page _(needs styling)_
+- Profile page _(needs styling)_
 
 ### Components that are finished:
 - Header.svelte
@@ -29,8 +29,8 @@ SnappThis is not yet ready to go live. The database in Directus has been set up 
 - Snap.svelte
 
 ### Components that are not finished yet:
-- Sidebar.svelte (needs SortFuncition)
-- AddButton.svelte (needs styling)
+- Sidebar.svelte _(needs SortFuncition)_
+- AddButton.svelte _(needs styling)_
 
 ## Features
 What functionalities are operational on the website? <br>
