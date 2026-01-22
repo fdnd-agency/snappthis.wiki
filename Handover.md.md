@@ -34,4 +34,10 @@ SnappThis is not yet ready to go live. The database in Directus has been set up 
 
 ## Features
 ## Challenges
+
 ## Next steps
+The project board backlog contains tasks that still need to be completed. The majority of these tasks are linked to corresponding user stories, which are documented in the user story column. All backlog items are prioritized using the MoSCoW method, making it clear in which order the tasks should be addressed. Must-have items are treated as the highest priority. Based on this prioritization, the following issues represent the most critical next steps in the project:
+- voorbeeld
+- voorbeeld
+- voorbeeld
+
