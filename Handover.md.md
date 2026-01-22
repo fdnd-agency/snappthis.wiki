@@ -33,6 +33,11 @@ SnappThis is not yet ready to go live. The database in Directus has been set up 
 - AddButton.svelte (needs styling)
 
 ## Features
+What functionalities are operational on the website? <br>
+
+- On the SnappMap page, users can adjust the grid layout of the Snapps. On the desktop version of the page, the sidebar provides an overview of the different grid options, all of which are fully functional. Snapps can be viewed in four different grid sizes. <br>
+- On the mobile version of the page, users can upload a Snapp. This is done by clicking the “Choose File” button. On a desktop, users can upload a photo from their computer. On a mobile device, users can either take a new photo or select one from their gallery to upload. To submit the Snapp, users click the green button. Once submitted, the Snapp appears on the SnappMap.
+
 ## Challenges
 
 ## Next steps
