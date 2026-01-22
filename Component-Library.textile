@@ -1,20 +1,39 @@
 # Components
+These are all the components which are in the code explained.
 
-Header
-├── Layout-navigation
-├── Sort / Starred
-└── Add
-    ├── SnappMap
-    └── Group
 
-Navigation
+## Header 
 
-Gallery
-├── Gridstate
-└── Listview
+<img width="1600" height="544" alt="image" src="https://github.com/user-attachments/assets/19a373ec-769e-492e-82bc-d699382ff2b8" />
 
-Capture Snapp
+The header component is included in every page, with binding it will show up the appropriate icon which is suiting the page where you are currently in.
 
-Feedback
+<img width="672" height="780" alt="image" src="https://github.com/user-attachments/assets/99cdabc2-46c2-4913-9011-450623b6de48" />
 
-Card
+In the header there is also the SnappMap dropdown. From here you can navigate to other snappMaps due the lack of time and change of routing is this feature not completed. Assigned in issue #71.
+
+
+## NavBar
+
+## Sidebar
+
+<img width="430" height="946" alt="image" src="https://github.com/user-attachments/assets/1afd382e-54fd-41a1-9606-47a9f9a31712" />
+
+
+The sidebar is a desktop-only component which will display the group that you are in with sort and layout functions. From here you can control the content of the SnappMap overview page. The sidebar will change to a dropdown menu on mobile version which is not working at the moment.
+
+### Layout navigation
+
+Inside the sidebar you will find the layout navigation. You can change the grid size of the content class in the snappmapoverview. For desktop there is only Large, Medium, Small and List and for mobile you can also see XLarge (2 column grid). The dropdown is not displayed yet.
+
+### SortFunction
+The sort function is deleted due lack of time to work on. The sort function is a function to sort all the snaps from most starred, most liked and chronological order. 
+
+## Card
+
+## SnappMapPreview
+
+
+## Snap
+
+## Capture
