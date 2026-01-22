@@ -47,7 +47,8 @@ There are several important points to keep in mind.
 
 ## Next steps
 The project board backlog contains tasks that still need to be completed. The majority of these tasks are linked to corresponding user stories, which are documented in the user story column. All backlog items are prioritized using the MoSCoW method, making it clear in which order the tasks should be addressed. Must-have items are treated as the highest priority. Based on this prioritization, the following issues represent the most critical next steps in the project:
-- voorbeeld
+- Error page and states
+[#179](https://github.com/fdnd-agency/snappthis/issues/179)
 - voorbeeld
 - voorbeeld
 
