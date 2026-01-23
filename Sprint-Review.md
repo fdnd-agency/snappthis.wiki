@@ -116,3 +116,38 @@ This time, we focused more on components like the **Navigation Bar, Group Overvi
 - Make sure that liking only works on other people’s photos.
 - Go through the MoSCoW method carefully.
 - Next meeting: Friday, January 23, 2026, from 10:00 to 11:00.
+
+## Last sprint review 23-01-26
+
+### DATA MODEL
+- Convert the current data model into Mermaid → in consultation with Iris?
+- Send the data model and handover to Marije
+
+### GENERAL
+- Make sure the design is identical across all browsers down to the smallest details → request from Marije to the next team
+- Should the login system be handled by Software Development? Marije will discuss this with our lecturers
+- The information structure is very complex; if the program paid more attention to this beyond just websites, a web app would be easier to understand in terms of information architecture
+- Mobile is intended for creation in groups and desktop is for everyone; more research is needed, not implementation yet
+- For the handover, don’t think in pages but more in terms of the data model and other key elements
+
+### HOME
+- Change the Snappmap H1 on the home page to “Snappthis”?
+- Home should really show the most recently active Snappmap; the app will mainly be reused by existing users rather than new users
+
+### GROUP
+- Have the data model reviewed by Marije
+- The data model is the core of the handover. It isn’t wrong, but it can be set up in a simpler/more logical way so linking and retrieving data becomes easier. We can explain and document this well for the next group, who can then pass it on to the lecturers so the database can be adjusted.
+- Data model → is USER_GROUP needed?
+
+### SNAPPMAP
+- Great that you arrive directly at the latest Snappmap via the group page; navigation to other pages will be added in the future via the header dropdown
+- The interaction of the add button should be adjusted: the upload button should become the photo button, and the send button should be more clearly indicated as the action to submit → figuring this out would be a great project for a next team
+- Great that you can upload photos and take a live photo on mobile and upload it. On desktop you can only choose from files, which is fine since it’s unlikely people will have their desktop screen narrow enough for the button to appear
+
+### SNAPP DETAIL
+- Snapp detail page: the date is not clickable, the Snappmap is currently shown twice. The long top bar that now shows the Snappmap should be changed to the group. “Snapp detail” can be removed. Pay attention to the order of the tags; they are currently in the wrong order.
+- What happens when you click on the tags? Has this been thought through? Yes, the designs exist, but the pages have not been worked out yet.
+- The difference between mobile and desktop behavior when clicking on a location is something that can be addressed later. MOBILE FIRST, because it serves a different function than desktop.
+
+### PROFILE PAGE
+- The styling of the profile page should also be consistent across all browsers
