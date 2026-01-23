@@ -120,8 +120,8 @@ This time, we focused more on components like the **Navigation Bar, Group Overvi
 ## Last sprint review 23-01-26
 
 ### DATA MODEL
-- Convert the current data model into Mermaid → in consultation with Iris?
-- Send the data model and handover to Marije
+- Convert the current data model into Mermaid
+- Send the data model and handover to Marije so she can check before the next group starts
 
 ### GENERAL
 - Make sure the design is identical across all browsers down to the smallest details → request from Marije to the next team
