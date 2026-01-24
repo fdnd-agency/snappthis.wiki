@@ -117,7 +117,7 @@ This time, we focused more on components like the **Navigation Bar, Group Overvi
 - Go through the MoSCoW method carefully.
 - Next meeting: Friday, January 23, 2026, from 10:00 to 11:00.
 
-## Last sprint review 23-01-26
+# Last sprint review 23-01-26
 
 ### DATA MODEL
 - Convert the current data model into Mermaid
