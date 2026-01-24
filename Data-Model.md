@@ -1,56 +1,9 @@
 ### Data Model
-```
-    USER {
-        string uuid
-        string username
-        string password
-        string email
-        string gender
-        string usecase
-        string birthyear
-        (snapps)
-        (groups)
-        (actions)
-    }
-    
-    SNAPP {
-        string uuid
-        date date_created
-        string location
-        string author
-	    int snappmapID
-	    (actions)
-    }
-    
-    SNAPPMAP {
-        int id
-        string name
-        date time_start
-        date time_end
-        bool allow_roll
-        (snapps)
-    }
-    
-    GROUP {
-        int id
-        string name
-        array snappmaps
-        array admins
-        string creator
-        (users)
-    }
-    
-    USER_GROUP {
-		int userID
-		int groupID
-    }
-    
-     SNAPP_USER_ACTION {
-	    int userID
-		string snappID
-		int actionID
-     }
-```
+
+[![](https://mermaid.ink/img/pako:eNqVVN1vmzAQ_1csS31LI1byQfwWtdXUh7VVur5USOgKF_BkbGSbdV2a_33GISsBtqp-gLvzffz8u7N3NFUZUkZRX3HINZSxJG49PlxvyO4gN8tYzWVO6ppnQ6NBLaHEwUYFxrwoPYzAErgYWHOUGeqx9CmYYfZnrm3xitBG7GN5EB5u1_f3H2LPwKL_JKlG9xuCFCoFy5UcbEBtC9XByaUlRkJVlVDdXI2h-bY-AdQEjPB4yqEHaHmJibGg7diG4-vd_KyUICCEekm0EqIH4-vm7vHzGFqjZ0j1eW5GJBnN2wzEkYijLdeq_gc7ic-0vvx-c3f7UaoWkae7XwLSpl2DGmdnZIPCt9IUvDKdAX97Oz9Xu3Zi2OGcaHqN6zspaYFL06Xh6NOhhJEfynu9sz_mxGUq6gzNaZ-6JRsIjBQwWnDIHyMV6q3SZfcY_3PXmCL_eUBAJzTXPKPM6hontETtLqpTqe9KTG2Bbjwoc2KGW6iFjWks9y6sAvmkVHmMdM3OC8q2IIzT6qqZ2fZ9-evib_ulqqWl7CLwKSjb0V9Oi5bT4CJazcPZYj6LonBCXymbLaeL8EsYRKtFEAaraL6f0N--ZjCNlvP9Hz_nb1Q?type=png)](https://mermaid.live/edit#pako:eNqVVN1vmzAQ_1csS31LI1byQfwWtdXUh7VVur5USOgKF_BkbGSbdV2a_33GISsBtqp-gLvzffz8u7N3NFUZUkZRX3HINZSxJG49PlxvyO4gN8tYzWVO6ppnQ6NBLaHEwUYFxrwoPYzAErgYWHOUGeqx9CmYYfZnrm3xitBG7GN5EB5u1_f3H2LPwKL_JKlG9xuCFCoFy5UcbEBtC9XByaUlRkJVlVDdXI2h-bY-AdQEjPB4yqEHaHmJibGg7diG4-vd_KyUICCEekm0EqIH4-vm7vHzGFqjZ0j1eW5GJBnN2wzEkYijLdeq_gc7ic-0vvx-c3f7UaoWkae7XwLSpl2DGmdnZIPCt9IUvDKdAX97Oz9Xu3Zi2OGcaHqN6zspaYFL06Xh6NOhhJEfynu9sz_mxGUq6gzNaZ-6JRsIjBQwWnDIHyMV6q3SZfcY_3PXmCL_eUBAJzTXPKPM6hontETtLqpTqe9KTG2Bbjwoc2KGW6iFjWks9y6sAvmkVHmMdM3OC8q2IIzT6qqZ2fZ9-evib_ulqqWl7CLwKSjb0V9Oi5bT4CJazcPZYj6LonBCXymbLaeL8EsYRKtFEAaraL6f0N--ZjCNlvP9Hz_nb1Q)
+
+
+
 ### Tables
 There are tables for users, their snapps, the groups that they're in, and the snappmaps created by those groups. 
 - The user table contains personal data like the user's name, email, and gender. 
@@ -70,54 +23,3 @@ One group can contain many snappmaps (one to many)
 
 ### Vragen
 - Hoe query ik hoeveel likes, dislikes en stars een SnappMap in totaal heeft?
-
-### Mermaid (verouderd)
-```mermaid
----
-config:
-  theme: redux-dark
-  layout: elk
----
-erDiagram
-    SNAPPMAP ||--o{ SNAPP : contains
-    GROUP ||--o{ SNAPPMAP : has
-    GROUP ||--o{ USER : includes
-    USER ||--o{ GROUP : creates
-    SNAPP ||--|| USER : belongs_to
-    USER {
-        string id
-        string username
-        string password
-        string email
-        string gender
-        string usecase
-        string birthyear
-        array snapps
-        array stars
-    }
-    SNAPP {
-        string uuid
-        date date_created
-        string location
-        string author
-        array likes
-        array stars
-        array tomatoes
-    }
-    SNAPPMAP {
-        string id
-        string name
-        date time_start
-        date time_end
-        array snapps
-        bool allow_roll
-    }
-    GROUP {
-        string id
-        string name
-        array members
-        array snappmaps
-        array admins
-        string creator
-    }
-```
