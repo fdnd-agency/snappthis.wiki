@@ -37,10 +37,7 @@
 
 
 # 28 November 2025
-
 ![IMG_0649](https://github.com/user-attachments/assets/19af85c5-a0e7-4937-830d-f4dcf3000625)
 
 # 24 January 2026
-
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f702889d-7d25-4c83-ac17-8e04757b670e" />
-
+![Image (36)](https://github.com/user-attachments/assets/2b373574-b843-4674-bf4d-e59163899ee7)
