@@ -4,14 +4,15 @@ In this wiki I am going to describe all the coding spikes I did on the webapplic
 
 -- Retro Page Transition --
 
-Live Link
+Pull Request
 
 ## Coding Spike Week 2
 
 -- Outlandish Header Component --
 
-Live Link
+Pull Request
 
 ## Coding Spike Week 3
 
 -- 
+Pull Request
