@@ -24,7 +24,11 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 ### Content
 [Sample sets](https://icthva-my.sharepoint.com/personal/m_ten_brink_hva_nl/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fm%5Ften%5Fbrink%5Fhva%5Fnl%2FDocuments%2FSnappthisFDND%2FSamplePhotosSnappthis&csf=1&web=1&e=BFipA4&ovuser=0907bb1e%2D21fc%2D476f%2D8843%2D02d09ceb59a7%2Cj%2Efaber%40hva%2Enl&OR=Teams%2DHL&CT=1758522725934&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI1MC8yNTA4MTUwMDcxNyIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=c224c8a1%2Da0f1%2De000%2D0b6e%2Df1a11f742c8e&cidOR=SPO&FolderCTID=0x012000D74FCCC39A9A3D46BD83544EF6B9E144&view=0)  
 
+### Links
+[repository](https://github.com/fdnd-agency/snappthis)  
+[live site](https://preeminent-gumption-453ef1.netlify.app/) 
 
+<!--
 ## Studentenwerk
 
 **Sprint 2: The Client** 
@@ -58,9 +62,9 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 * Anouk
 * Miel
 * Iris
+-->
 
-[repository](https://github.com/fdnd-agency/snappthis)  
-[live site](https://preeminent-gumption-453ef1.netlify.app/) 
+
 
  
 
