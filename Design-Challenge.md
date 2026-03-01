@@ -36,10 +36,16 @@ https://fdnd-agency.directus.app/items/snappthis_action
 [repository](https://github.com/fdnd-agency/snappthis)  
 [Dev site](https://milledoni.dev.fdnd.nl/) 
 
-<!--
 ## Studentenwerk
 
-**Sprint 2: The Client** 
+**Semester 1 - The Static Web**  
+
+| Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
+
+
+Sprint 2: The Client
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
@@ -51,7 +57,9 @@ https://fdnd-agency.directus.app/items/snappthis_action
 | Ahlam |	[repository](https://github.com/addaahva/the-client-website)  |	[live site](https://addaahva.github.io/the-client-website/) |
 | Jadon |	[repository](https://github.com/Jadonfdnd/the-client-website)  |	 |
 
-**Sprint 3: All human** 
+
+
+Sprint 3: All human
  
 
 |  |  |  | 
@@ -65,12 +73,17 @@ https://fdnd-agency.directus.app/items/snappthis_action
 | Jadon |	  |	 |
 
 
-**Sprint 14/15: Lose Your Head**  
+
+
+**Semester 3 - Workflow, Tooling & Frameworks**  
+
+Sprint 14/15: Lose Your Head
 
 * Anouk
 * Miel
 * Iris
--->
+
+
 
 
 
