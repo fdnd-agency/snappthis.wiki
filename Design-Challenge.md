@@ -42,35 +42,14 @@ https://fdnd-agency.directus.app/items/snappthis_action
 
 | Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
+| Gijs | [Sprint 2](https://github.com/gijscreator/the-client-website) | [Sprint 3](https://github.com/gijscreator/all-human-accessible-website) | [Sprint 4](https://github.com/gijscreator/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/gijscreator/fix-the-flow-interactive-website) |
+| Tjeerd | [Sprint 2](https://github.com/Tjeerd-JW/the-client-website) | [Sprint 3](https://github.com/Tjeerd-JW/all-human-accessible-website) | [Sprint 4](https://github.com/Tjeerd-JW/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Tjeerd-JW/fix-the-flow-interactive-website) |
+| Thomas | [Sprint 2](https://github.com/ThomasSeisveld/snappthis) | [Sprint 3](https://github.com/ThomasSeisveld/all-human-accessible-website) | [Sprint 4](https://github.com/ThomasSeisveld/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/ThomasSeisveld/fix-the-flow-interactive-website) |
+| Julian | [Sprint 2](https://github.com/juliandavelaar/the-client-website) | [Sprint 3](https://github.com/JulianDavelaar/all-human-accessible-website) | [Sprint 4](https://github.com/JulianDavelaar/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/JulianDavelaar/fix-the-flow-interactive-website) |
+| Heba | [Sprint 2](https://github.com/handouh1/the-client-website) | [Sprint 3](https://github.com/hebaahx/all-human-accessible-website) | [Sprint 4](https://github.com/hebaahx/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/hebaahx/fix-the-flow-interactive-website) |
+| Ahlam | [Sprint 2](https://github.com/addaahva/the-client-website) | [Sprint 3](https://github.com/addaahva/all-human-accessible-website) | [Sprint 4](https://github.com/ahlamad/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/ahlamad/fix-the-flow-interactive-website) |
+| Jadon | [Sprint 2](https://github.com/Jadonfdnd/the-client-website) | [Sprint 3](https://github.com/Jadonfdnd/all-human-accessible-website) | [Sprint 4](https://github.com/Jadonfdnd/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Jadonfdnd/fix-the-flow-interactive-website) |
 
-
-Sprint 2: The Client
-
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| Gijs |	[repository](https://github.com/gijscreator/the-client-website)  |	[live site](https://gijscreator.github.io/the-client-website/) |
-| Tjeerd |	[repository](https://github.com/Tjeerd-JW/the-client-website)  |	[live site](https://tjeerd-jw.github.io/the-client-website/) |
-| Thomas |	[repository](https://github.com/ThomasSeisveld/snappthis)  |	[live site](https://thomasseisveld.github.io/snappthis/) |
-| Julian |	[repository](https://github.com/juliandavelaar/the-client-website)  |	[live site](https://juliandavelaar.github.io/the-client-website/) |
-| Heba |	[repository](https://github.com/handouh1/the-client-website)  |	[live site](https://handouh1.github.io/the-client-website/) |
-| Ahlam |	[repository](https://github.com/addaahva/the-client-website)  |	[live site](https://addaahva.github.io/the-client-website/) |
-| Jadon |	[repository](https://github.com/Jadonfdnd/the-client-website)  |	 |
-
-
-
-Sprint 3: All human
- 
-
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| Gijs |	  |	[live site](https://gijscreator.github.io/all-human-accessible-website/) |
-| Tjeerd |	[repository](https://github.com/Tjeerd-JW/all-human-accessible-website)  |	[live site](https://tjeerd-jw.github.io/all-human-accessible-website/) |
-| Thomas |	  |	[live site](https://thomasseisveld.github.io/all-human-accessible-website/) |
-| Julian |	[repository](https://github.com/JulianDavelaar/all-human-accessible-website)  |	[live site](https://juliandavelaar.github.io/all-human-accessible-website/) |
-| Heba |	  |	 |
-| Ahlam |	[repository](https://github.com/addaahva/all-human-accessible-website)  |	[live site](https://addaahva.github.io/all-human-accessible-website/) |
-| Jadon |	  |	 |
 
 
 
