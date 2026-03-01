@@ -10,7 +10,7 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 
 **Design Challenge: Ontwerp en ontwikkel een webapplicatie voor Snappthis die gebruikers een intuïtieve en naadloze ervaring biedt bij het maken en delen van foto's en 'photo mind maps' binnen een groep.**
 
-[Project board](https://github.com/orgs/fdnd-agency/projects/82)
+[Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/82)
 
 ## Resources
 ### Design
@@ -24,9 +24,17 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 ### Content
 [Sample sets](https://icthva-my.sharepoint.com/personal/m_ten_brink_hva_nl/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fm%5Ften%5Fbrink%5Fhva%5Fnl%2FDocuments%2FSnappthisFDND%2FSamplePhotosSnappthis&csf=1&web=1&e=BFipA4&ovuser=0907bb1e%2D21fc%2D476f%2D8843%2D02d09ceb59a7%2Cj%2Efaber%40hva%2Enl&OR=Teams%2DHL&CT=1758522725934&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI1MC8yNTA4MTUwMDcxNyIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=c224c8a1%2Da0f1%2De000%2D0b6e%2Df1a11f742c8e&cidOR=SPO&FolderCTID=0x012000D74FCCC39A9A3D46BD83544EF6B9E144&view=0)  
 
-### Links
+*Directus API endpoints*  
+https://fdnd-agency.directus.app/items/snappthis_user  
+https://fdnd-agency.directus.app/admin/content/snappthis_snap  
+https://fdnd-agency.directus.app/items/snappthis_snapmap  
+https://fdnd-agency.directus.app/items/snappthis_group  
+https://fdnd-agency.directus.app/items/snappthis_action
+
+
+### Release candidate
 [repository](https://github.com/fdnd-agency/snappthis)  
-[live site](https://preeminent-gumption-453ef1.netlify.app/) 
+[Dev site](https://milledoni.dev.fdnd.nl/) 
 
 <!--
 ## Studentenwerk
