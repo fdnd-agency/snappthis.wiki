@@ -12,6 +12,23 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 
 [Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/82)
 
+## Epics semester 2
+
+### Upload Photo
+Ontwerp en ontwikkel het uploaden van een foto bij een foto-opdracht.
+
+### Add heart ❤️
+Ontwerp en ontwikkel een like snapp functie.
+
+### Throw tomato 🍅
+Ontwerp en ontwikkel een dislike snapp functie.
+
+### Add Star ⭐️
+Ontwerp en ontwikkel een favorieten snapp functie.
+
+
+
+
 ## Resources
 ### Design
 [SnappThis Screens](https://github.com/fdnd-agency/snappthis/blob/main/design/2025SnappthisScreens.pdf)   
