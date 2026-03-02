@@ -67,9 +67,15 @@ https://fdnd-agency.directus.app/items/snappthis_action
 | Ahlam | [Sprint 2](https://github.com/addaahva/the-client-website) | [Sprint 3](https://github.com/addaahva/all-human-accessible-website) | [Sprint 4](https://github.com/ahlamad/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/ahlamad/fix-the-flow-interactive-website) |
 | Jadon | [Sprint 2](https://github.com/Jadonfdnd/the-client-website) | [Sprint 3](https://github.com/Jadonfdnd/all-human-accessible-website) | [Sprint 4](https://github.com/Jadonfdnd/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Jadonfdnd/fix-the-flow-interactive-website) |
 
+**Semester 2 - Data-Driven Web**
 
-
-
+| Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Mouaad | ... | ... | ... | ... |
+| Mathijs | ... | ... | ... | ... |
+| Sieuwke | ... | ... | ... | ... |
+| Tom | ... | ... | ... | ... |
+| Yassine | ... | ... | ... | ... |
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
 
