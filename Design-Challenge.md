@@ -52,7 +52,7 @@ Ontwerp en ontwikkel een favorieten snapp functie.
 
 ### Release candidate
 [repository](https://github.com/fdnd-agency/snappthis)  
-[Dev site](https://milledoni.dev.fdnd.nl/) 
+[Dev site](http://snappthis.dev.fdnd.nl/) 
 
 ## Studentenwerk
 
