@@ -77,7 +77,7 @@ Ontwerp en ontwikkel een favorieten snapp functie.
 | Sieuwke | ... | ... | ... | ... |
 | Tom | ... | ... | ... | ... |
 | Yassine | ... | ... | ... | ... |
-| Caitline | ... | ... | ... | ... |
+| Caitlin | ... | ... | ... | ... |
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
 
