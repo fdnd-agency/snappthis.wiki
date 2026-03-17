@@ -72,12 +72,14 @@ Ontwerp en ontwikkel een favorieten snapp functie.
 
 | Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Mouaad | ... | ... | ... | ... |
-| Mathijs | ... | ... | ... | ... |
-| Sieuwke | ... | ... | ... | ... |
-| Tom | ... | ... | ... | ... |
-| Yassine | ... | ... | ... | ... |
-| Caitlin | ... | ... | ... | ... |
+| Caitlin | [Sprint 8](https://github.com/Caitlin-fdnd/server-side-rendering-server-side-website) | ... | ... | ... |
+| Mouaad | [Sprint 8](https://github.com/Mouaad020/server-side-rendering-server-side-website) | ... | ... | ... |
+| Mathijs | [Sprint 8](https://github.com/MathijsN/server-side-rendering-server-side-website) | ... | ... | ... |
+| Sieuwke | [Sprint 8](https://github.com/SieuwkeSheta/server-side-rendering-server-side-website) | ... | ... | ... |
+| Tom | [Sprint 8](https://github.com/TZGaming/server-side-rendering-server-side-website) | ... | ... | ... |
+| Yassine | [Sprint 8](https://github.com/yassineAk1/server-side-rendering-server-side-website) | ... | ... | ... |
+
+
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
 
