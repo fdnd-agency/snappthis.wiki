@@ -5,3 +5,25 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 [Bekijk het filmpje](https://vimeo.com/167648023?fl=pl&fe=vl)
 
 <img width="797" height="449" alt="image" src="https://github.com/user-attachments/assets/7d9c0708-d254-4d59-8beb-f104e7c62c4f" />
+
+
+## Resources
+### Design
+[SnappThis Screens](https://github.com/fdnd-agency/snappthis/blob/main/design/2025SnappthisScreens.pdf)   
+[SnappThis Screens Inivte/Login/Register](https://github.com/fdnd-agency/snappthis/blob/main/design/2025SsnappthisScreensInviteLogInRegister.pdf)  
+[SnappThis Colour Palette](https://github.com/fdnd-agency/snappthis/blob/main/design/snappthis-colour-palette.pdf)  
+[SnappThis Typography](https://github.com/fdnd-agency/snappthis/blob/main/design/SnappthisLayoutTypography.pdf)  
+
+[Bekijk hier alle SnappThis bestanden](https://icthva-my.sharepoint.com/:f:/r/personal/m_ten_brink_hva_nl/Documents/SnappthisFDND?csf=1&web=1&e=BFipA4)
+
+### Content
+[Sample sets](https://icthva-my.sharepoint.com/personal/m_ten_brink_hva_nl/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fm%5Ften%5Fbrink%5Fhva%5Fnl%2FDocuments%2FSnappthisFDND%2FSamplePhotosSnappthis&csf=1&web=1&e=BFipA4&ovuser=0907bb1e%2D21fc%2D476f%2D8843%2D02d09ceb59a7%2Cj%2Efaber%40hva%2Enl&OR=Teams%2DHL&CT=1758522725934&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI1MC8yNTA4MTUwMDcxNyIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=c224c8a1%2Da0f1%2De000%2D0b6e%2Df1a11f742c8e&cidOR=SPO&FolderCTID=0x012000D74FCCC39A9A3D46BD83544EF6B9E144&view=0)  
+
+#### Directus API endpoints 
+
+* https://fdnd-agency.directus.app/items/snappthis_user
+* https://fdnd-agency.directus.app/items/snappthis_snap
+* https://fdnd-agency.directus.app/items/snappthis_snapmap
+* https://fdnd-agency.directus.app/items/snappthis_group
+* https://fdnd-agency.directus.app/items/snappthis_action
+
