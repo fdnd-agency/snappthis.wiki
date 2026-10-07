@@ -8,6 +8,10 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 
 ..of lees meer over SnappThis op de website: https://snappthis.com/
 
+### Design challenge
+Hoe kan de webapplicatie SnappThis worden uitgebreid, zodat gebruikers foto-opdrachten en groepen met groepsleden kunnen aanmaken en beheren in de app zelf?
+
+
 [Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/82)
 
 ## Resources
