@@ -7,3 +7,5 @@ Snappthis is een innovatieve webapplicatie die gebruikers in staat stelt om eenv
 <img width="797" height="449" alt="image" src="https://github.com/user-attachments/assets/7d9c0708-d254-4d59-8beb-f104e7c62c4f" />
 
 ..of lees meer over SnappThis op de website: https://snappthis.com/
+
+[Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/82)
